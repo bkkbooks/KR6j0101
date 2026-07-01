@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0101/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 淨瑠璃淨土摽
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0929.xml
+    old_id: T19n0929
+hash: sha256:7b5d7e0edb6dfd4cab996f998eedc12619d76d0c0089eb1e7313f94419ef3d43

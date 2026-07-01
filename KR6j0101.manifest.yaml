@@ -1,0 +1,42 @@
+canonical_identifier: bkk:krp/KR6j0101/v1
+canonical_location: https://kanripo.org/bkk/KR6j0101/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 淨瑠璃淨土摽
+  identifiers:
+    alt_id:
+    - T19n0929
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n0929.xml
+    old_id: T19n0929
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0101_000.yaml, hash: 'sha256:7b5d7e0edb6dfd4cab996f998eedc12619d76d0c0089eb1e7313f94419ef3d43'}
+  - {seq: 1, filename: KR6j0101_001.yaml, hash: 'sha256:fe666ab946a1745d07cbd8a4d1bfcb151ae42f3d155bf90463c4e02b54f22f90'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0101_001.markers.yaml, hash: 'sha256:89ffe85ba4a3afbadc11dcf7f1aa8af2bebaf821cf8f0b7a0f5f1a6be717b010'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0101_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1186
+  label: 淨瑠璃淨土摽
+  type: juan
+  level: 1
+hash: sha256:101b76a64e0df00a8da6dd3d7cb7d9758d76f873c709ba48befd774e2347e9e7
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
