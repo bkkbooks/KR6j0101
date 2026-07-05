@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0101_000.yaml, hash: 'sha256:7b5d7e0edb6dfd4cab996f998eedc12619d76d0c0089eb1e7313f94419ef3d43'}
-  - {seq: 1, filename: KR6j0101_001.yaml, hash: 'sha256:fe666ab946a1745d07cbd8a4d1bfcb151ae42f3d155bf90463c4e02b54f22f90'}
+  - {seq: 1, filename: KR6j0101_001.yaml, hash: 'sha256:821c0fd576a2d9a9204e322571be55540d9426f970eb4948eade86a5afc3bac6'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0101_001.markers.yaml, hash: 'sha256:89ffe85ba4a3afbadc11dcf7f1aa8af2bebaf821cf8f0b7a0f5f1a6be717b010'}
+  - {seq: 0, role: markers, filename: assets/KR6j0101_000.markers.yaml, hash: 'sha256:96cef2852801405b835ece1637c5218e29e4cd50cd52f461f8ca8c0e7e11c17b'}
+  - {seq: 1, role: markers, filename: assets/KR6j0101_001.markers.yaml, hash: 'sha256:ab4d20ab205ce74377117d02eb2115abd30c4310a2c822d433183c9426399a73'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 淨瑠璃淨土摽
   type: juan
   level: 1
-hash: sha256:101b76a64e0df00a8da6dd3d7cb7d9758d76f873c709ba48befd774e2347e9e7
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:00036b53dca854c519fac2801f30fe79ffe7fb33b9d167e3faaa7f45ffeaf911
