@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0101/v1
 canonical_location: https://kanripo.org/bkk/KR6j0101/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 淨瑠璃淨土摽
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0101_000.yaml, hash: 'sha256:7b5d7e0edb6dfd4cab996f998eedc12619d76d0c0089eb1e7313f94419ef3d43'}
-  - {seq: 1, filename: KR6j0101_001.yaml, hash: 'sha256:821c0fd576a2d9a9204e322571be55540d9426f970eb4948eade86a5afc3bac6'}
+  - {seq: 1, filename: KR6j0101_001.yaml, hash: 'sha256:ba855ef55ac1c8fe480b9ba1dda2763779d69e0628725e087fa2fff71b85abd4'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0101_000.markers.yaml, hash: 'sha256:96cef2852801405b835ece1637c5218e29e4cd50cd52f461f8ca8c0e7e11c17b'}
-  - {seq: 1, role: markers, filename: assets/KR6j0101_001.markers.yaml, hash: 'sha256:ab4d20ab205ce74377117d02eb2115abd30c4310a2c822d433183c9426399a73'}
+  - {seq: 1, role: markers, filename: assets/KR6j0101_001.markers.yaml, hash: 'sha256:daa4b379beaeec17840acc90233204bf131222796a3d585b017c066c09a434f7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 淨瑠璃淨土摽
   type: juan
   level: 1
-hash: sha256:00036b53dca854c519fac2801f30fe79ffe7fb33b9d167e3faaa7f45ffeaf911
+hash: sha256:03749ac8779fc231bb614beaa709a29ffaa319f85f655e40d45a987bd9a5f389
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
